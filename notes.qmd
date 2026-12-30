@@ -1,0 +1,20 @@
+# Docker instructions
+https://docs.docker.com/reference/dockerfile/
+
+- ADD: add local or remote files and directories.
+- ARG: use build-time variables.
+- CMD: specify default commands.
+- COPY: copy files and directories.
+- ENTRYPOINT: specify default execuatble.
+- ENV: set environment variables.
+- EXPOSE: describe which ports your application is listening on.
+- FROM: create a new build stage from a base image.
+- HEALTHCHECK: check a container;s health on startup.
+- MAINTAINER: specify the author of an image.
+- ONBUILD: specify instructions for when the image is used in a build.
+- RUN: execute build commands.
+- SHELL: set the default shell of an image.
+- STOPSIGNAL: specify the system call signal for exiting a container.
+- USER: set user and group ID.
+- VOLUME: create volumn mounts.
+- WORKDIR: change working directory.
